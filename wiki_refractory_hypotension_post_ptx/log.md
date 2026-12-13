@@ -1562,3 +1562,21 @@ User query：「那我的意思是如果考慮足部血管狀態，移植要放�
 2. `analysis_master_timeline`：新增「三個月趨勢綜合分析（9/10→10/08→11/05）」含 URR 計算表（62.7→69.2→74.0%）、磷+Ca×P 變化（56.4→36.1）、iron-restricted erythropoiesis 評估、三大改善+三大盲區結論、下次 lab 預期觀察項
 3. `analysis_master_timeline` Master Timeline 表：新增 10/08 + 11/05 兩列（9/10 已有），含 P 首次達標、URR 74%、ferric citrate 推斷等摘要
 4. `img/trend_*.png`（4 張）：URR 趨勢、P+Plt 雙軸圖（含 ferric citrate 介入標註）、RBC indices 柱狀圖（含正常值線）、Ca×P 柱狀圖（含高風險線）——嵌入三個月趨勢分析段
+
+## [2026-12-13] update | 2026/12/10 月度 lab + 2026/06/09 腦部 MRI
+
+**來源**：健康存摺截圖 115/12/10 lab（完整 panel + iron studies + iPTH）+ 115/06/09 brain MRI（報告 115/12/13 上傳）
+
+### 關鍵發現
+
+- **Iron studies 終於回歸**：Ferritin 6.9→33.4（~5 倍回升、補鐵有效），但 TSAT 5.3→6.6%（仍極低、鐵卡在儲備端無法進入造血），可能需評估 IV iron
+- **iPTH 31.8**：停 vit D 半年，28.6→31.8 僅升 3.2——可能是 PTX 後永久性 relative hypoparathyroidism，autoimplant 分泌能力有限
+- **MCV/MCH/MCHC 首見微升 + RDW 首次下降**：iron-restricted erythropoiesis 開始改善的早期信號
+- **P 4.5 連續 2 月達標、URR 73.7% 維持、K 4.1 大幅改善、Glucose 98 回正常**
+- **腦部 MRI（6/09）vs 2023/12**：ADPKD 動脈瘤 screening 仍陰性、白質變化穩定無進展（2.5 年）
+
+### Wiki 更新
+
+1. `analysis_master_timeline` Master Timeline 表：新增 12/10 lab 列 + 6/09 brain MRI 列
+2. `analysis_master_timeline`：新增「2026/12/10 松禾月度 lab」段——含完整數據對照表、iron studies 解讀（Ferritin↑ 但 TSAT 卡住）、iPTH 解讀（停 vit D 半年效果微弱、可能永久性 relative hypoparathyroidism）
+3. `analysis_master_timeline`：新增「2026/06/09 腦部 MRI/MRA」段——含完整報告、與 2023/12 比較表

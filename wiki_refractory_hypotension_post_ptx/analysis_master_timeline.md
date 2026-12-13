@@ -84,6 +84,8 @@ tags: [master_timeline, medical_history, surgical_history, imaging_history, lab_
 | 🔥🚨 **2026/09/10** | 🩸 抽血 | **月度 lab（含 iron studies 完整組——3 個月 gap 終於補上）**| 🚨🚨 **絕對嚴重缺鐵：Ferritin 35.3 → 6.9（catastrophic drop）、TSAT 5.3%（vs 6/4 7.0%）、Iron 18、TIBC 339**、⚠️ **Hb 12.8 → 11.5**（sustained drop、非 dilutional）、⚠️ **MCV 70.1 / MCH 19.0 / MCHC 27.1** 全部更差、⚠️ **P 5.9**（略降但仍 > 5.5）、⚠️ **URR 62.7% 首次 < 65% target**（HD 效率下降需追查、可能 AVG restenosis）、K 5.3 stable、Ca 9.0、ALT 10/AST 7 Cretrol clear、Glucose 86 恢復正常。**❌ LDL/CK/iPTH 仍未測** | 本頁 §9/10 lab 表 |
 | 🔥 **2026/10/08** | 🩸 抽血 | **松禾月度完整 panel**（健康存摺 115/10/08）| **P 6.2 H**（9/10 5.9→6.2 持續惡化）、Plt **650 H**（reactive thrombocytosis peak）、Hb 11.5 穩定、**URR 69.2%**（回升 +6.5pp、重新達標）、Cr 12.52、K 5.0、Ca 9.1、Na 134、Glucose 105、Uric acid 8.0、ALT 13/AST 9、Alb 4.3、ALP 60。**❌ 仍缺**：iron studies / iPTH / LDL / CK | 本頁 §10/08+11/05 lab 表 |
 | 🔥 **2026/11/05** | 🩸 抽血 | **松禾月度完整 panel**（健康存摺 115/11/05）| 🎉 **P 4.2 首次達標**（6.2→4.2 斷崖式 −32%、推斷 ferric citrate 介入）、Plt **480**（650→480 驟降、citrate 抗血小板效應）、Hb 11.3 穩定、🎉 **URR 74.0%**（三月 trajectory 62.7→69.2→74.0、HD 效率持續改善）、Ca 8.6（略降、ferric citrate 取代部分 CaCO3）、Ca×P 36.1（−35% vs 10/08）、K 5.0、Na 135、Glucose 111、Uric acid 7.2、ALT 9/AST 8、Alb 4.3、ALP 56。**❌ 仍缺**：iron studies / iPTH / LDL / CK——**連續 5 個月未追蹤** | 本頁 §10/08+11/05 lab 表 |
+| 🔥 **2026/12/10** | 🩸 抽血 | **松禾月度完整 panel + 終於含 iron studies + iPTH**（健康存摺 115/12/10）| 🎉 **Ferritin 33.4**（6.9→33.4 ~5 倍回升、補鐵有效但仍 < HD target 100）、**TSAT 6.6%**（5.3→6.6%、仍極低 < 20% target）、Iron 21、TIBC 316、🎉 **iPTH 31.8**（28.6→31.8、停 vit D 半年僅升 3.2、仍遠低於 150-300 target）、P 4.5 ✅ 持續達標、URR **73.7%** ✅ 維持、K **4.1**（5.0→4.1 大幅改善）、Glucose **98** 回正常、**RDW 21.8↓ 首次下降**、MCV 71.0/MCH 19.3/MCHC 27.2 微升、Hb 11.3 穩定、Ca 8.6、Na 138、Cr 11.26、Plt 501、Alb 4.1、ALP 54、ALT 11/AST 12、Cholesterol 112、TG 182、Uric acid 5.9↓ | 本頁 §12/10 lab 表 |
+| **2026/06/09** | 影像 | **腦部 MRI/MRA 無造影劑（NTUH）**（報告 115/12/13 上傳）| FLAIR 雙側大腦白質幾個模糊高訊號結節、腦溝腦室正常、DWI 無限制擴散、顱骨完整、MRA Willis 環無明確血管異常。**Minimal non-specific white matter change**（與 2023/12 一致、無進展）| 本頁 §Brain MRI |
 | **2026/10/13**（預定）| 評估 | **AVG PTA #2 follow-up**（葉聰賜）| 主動討論：vein mapping / surveillance US 縮短間隔 / DCB / 備用通路啟動 timing | [CAD §C](analysis_cad_contribution_to_refractory_idh.md) |
 
 ---
@@ -331,6 +333,102 @@ tags: [master_timeline, medical_history, surgical_history, imaging_history, lab_
 | **Ca** | 7/4 8.9 tracking | 中 |
 | **iPTH** | 6/4 28.6 trajectory | 中 |
 | ALP / Albumin / BUN | 例行 | 低 |
+
+### 2026/12/10 松禾月度 lab — Iron studies + iPTH 終於回歸
+
+**來源**：健康存摺截圖（115/12/10）。**這是 9/10 以來首次包含 iron studies，也是 6/4 以來首次包含 iPTH**。
+
+#### 🩸 完整數據
+
+| 項目 | 11/05 | **12/10** | Trend | 評估 |
+|------|-------|---------|-------|------|
+| **Ferritin** | ❌ 缺 | **33.4** | ↑（vs 9/10 6.9）| 🟡 ~5 倍回升確認補鐵有效，但仍遠低於 HD target > 100 |
+| **Iron** | ❌ 缺 | **21** | ↑（vs 9/10 18）| 仍偏低（ref 60-170）|
+| **TIBC** | ❌ 缺 | **316** | ↓（vs 9/10 339）| 改善中 |
+| **TSAT** | ❌ 缺 | **6.6%** | ↑（vs 9/10 5.3%）| 🚨 **仍極低**（HD target > 20%）——Ferritin 回升但 TSAT 幾乎沒動 = 鐵仍卡在儲備端、無法有效進入造血 |
+| **iPTH** | ❌ 缺 | **31.8** | ↑（vs 6/4 28.6）| 🚨 **停 vit D 半年僅升 3.2**（28.6→31.8），仍遠低於 KDIGO HD target 150-300 |
+| Hb | 11.3 | **11.3** | → | 穩定 |
+| Hct | 41.8 | **41.6** | → | 穩定 |
+| **MCV** | 70.4 | **71.0** | ↑ +0.6 | 🟢 **首見回升**——可能是 ferric citrate 2 個月後紅血球開始含更多鐵 |
+| **MCH** | 19.0 | **19.3** | ↑ +0.3 | 🟢 同步微升 |
+| **MCHC** | 27.0 | **27.2** | ↑ +0.2 | 🟢 同步微升 |
+| **RDW-CV** | 22.6 H | **21.8 H** | ↓ −0.8 | 🟢 **首次下降**——anisocytosis 改善中、新紅血球趨向均一 |
+| Plt | 480 | **501** | ↑ | 略回彈但遠低於 10 月 peak 650 |
+| RBC | 5.94 | **5.86** | → | 穩定 |
+| WBC | 9.2 | **7.8** | ↓ | 回正常 |
+| **P** | 4.2 | **4.5** | → | ✅ **連續 2 月達標**（KDIGO 3.5-5.5）|
+| Ca | 8.6 | **8.6** | → | 不變 |
+| Ca×P | 36.1 | **38.7** | → | 仍安全 |
+| **K** | 5.0 | **4.1** | ↓ −0.9 | ✅ **大幅改善**（4.1 是近期最佳）|
+| Na | 135 | **138** | ↑ | ✅ 回正常 |
+| Cr | 11.50 | **11.26** | → | 穩定 |
+| **Glucose** | 111 | **98** | ↓ | ✅ **回正常**（86→105→111→98 的上升趨勢已打斷）|
+| **Uric acid** | 7.2 | **5.9** | ↓ −1.3 | ✅ 明顯改善 |
+| BUN pre | 71.2 | **66.6** | ↓ | — |
+| BUN post | 18.5 | **17.5** | ↓ | — |
+| **URR** | 74.0% | **73.7%** | → | ✅ 維持達標（4 個月 trajectory 62.7→69.2→74.0→73.7）|
+| ALT / AST | 9 / 8 | **11 / 12** | → | 正常，Cretrol 肝毒性 clear |
+| Albumin | 4.3 | **4.1** | ↓ | 略降，仍正常 |
+| ALP | 56 | **54** | → | 穩定 |
+| Cholesterol | — | **112** | — | 低（HD 常見）|
+| TG | — | **182** | — | 偏高 |
+
+#### 📊 Iron studies 解讀 — Ferritin 回升但 TSAT 卡住
+
+| 指標 | 9/10 | **12/10** | HD Target | 達標？ |
+|------|------|---------|-----------|--------|
+| Ferritin | 6.9 | **33.4** | > 100 | ❌（僅 1/3 target）|
+| TSAT | 5.3% | **6.6%** | > 20% | ❌（僅 1/3 target）|
+| Iron | 18 | **21** | 60-170 | ❌ |
+| TIBC | 339 | **316** | 240-450 | ✅ 範圍內 |
+
+→ **Ferritin 6.9→33.4 ~5 倍回升**確認補鐵有效（ferric citrate 推斷正確），但 **TSAT 只從 5.3→6.6%**（+1.3pp），鐵仍主要進入儲備（Ferritin↑），無法有效載入 transferrin 進入造血。MCV/MCH 微升 + RDW 首降是積極信號，但完全回正需更多時間。
+
+→ **臨床意義**：oral ferric citrate 的鐵吸收效率有限，以目前 TSAT 6.6% 的嚴重程度，可能需要**評估 IV iron 補充**以加速回正。
+
+#### 🦴 iPTH 解讀 — 停 vit D 半年效果微弱
+
+| 時間點 | iPTH | 事件 |
+|--------|------|------|
+| 2025/12 | 17.5 | 過度抑制 baseline |
+| 2026/05 | — | 停活性 vit D |
+| 2026/06/04 | 28.6 | 停 vit D 1 個月，+63% |
+| **2026/12/10** | **31.8** | 停 vit D **7 個月**，僅再 +3.2 |
+
+→ **停 vit D 第 1 個月快速反彈（17.5→28.6），之後 6 個月幾乎停滯（28.6→31.8）**。iPTH 31.8 仍遠低於 KDIGO HD target 150-300。
+
+→ **可能原因**：PTX 後殘存副甲狀腺功能極有限（切除 3.77g、僅 0.80g autoimplant），即使解除 vit D 抑制，自體植入的副甲狀腺可能已是最大分泌能力。這可能是**永久性 relative hypoparathyroidism**，不會靠停 vit D 自行回到正常。
+
+→ **臨床 implication**：iPTH 31.8 長期停滯 = **adynamic bone disease 風險持續**。需與醫師討論是否接受此 iPTH 水平為 PTX 後 new normal，或考慮其他促進 PTH 分泌的策略。
+
+### 2026/06/09 腦部 MRI/MRA（NTUH，報告 2026/12/13 上傳）
+
+**檢查**：磁振造影 — 無造影劑（醫囑代碼 33084B）
+**就醫日期**：115/06/09（2026/06/09）
+**醫事機構**：台大醫院
+**報告上傳**：115/12/13 12:43（延遲 6 個月上傳）
+
+**報告內容**：
+> MRI of the brain without i.v. contrast enhancement shows:
+> 1. A few ill-defined hyperintense nodules on FLAIR images in bilateral cerebral white matter.
+> 2. The sulci fissures and ventricles are within normal limits.
+> 3. No focal diffusion restriction on DWI and ADC map.
+> 4. The cranial vault is intact.
+> 5. MRA reveals no definite vascular abnormality of the Willis circle of arteries.
+> Minimal non-specific white matter change.
+
+**與 2023/12 腦部 MRI 比較**：
+
+| 項目 | 2023/12 | 2026/06/09 | 評估 |
+|------|---------|------------|------|
+| 顱內動脈瘤 | 陰性 | MRA Willis 環無異常 | ✅ **ADPKD 相關動脈瘤 screening 仍陰性** |
+| 白質變化 | 輕微 WMH | Minimal non-specific WM change | ✅ **無明顯進展**（2.5 年間穩定）|
+| 微出血 | 無 | DWI 無限制擴散 | ✅ |
+| 腦溝腦室 | — | 正常 | ✅ 無腦萎縮 |
+
+→ **ADPKD 病人需要定期腦部 MRA screening**（顱內動脈瘤發生率 ~12% vs 一般人 2-3%）。2023/12 和 2026/06 兩次都是陰性，間隔 2.5 年，是好消息。白質變化穩定，與 HD + CAD 背景相符，無需特別處理。
+
+---
 
 ### 2026/10/08 + 2026/11/05 松禾月度 lab update
 
