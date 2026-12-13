@@ -37,6 +37,12 @@ tags: [master_timeline, medical_history, surgical_history, imaging_history, lab_
 
 ## 🗓 Master Timeline（依時序）
 
+> ⚠️ **採血條件**：松禾月度 lab 均為**飯後、透析前**抽血。病人固定約 16:15-16:30 吃飯，飯後到透析室上機前抽血。判讀時注意：
+> - **Glucose**：飯後值，空腹會更低（飯後 98 = 實際空腹可能 ~80s，完全正常）
+> - **K**：飯後略高，實際空腹可能更低（飯後 4.1 更可以放心）
+> - **TG**：飯後偏高，空腹可能低 30-50%（飯後 182 → 空腹估 ~120，不用擔心）
+> - **P**：受 ferric citrate 餐中 phosphate binding 影響，反映的是 binder 有效工作後的值
+
 | 日期 | 類別 | 事件 | 數值 / 結果 | 細節參考 |
 |------|------|------|------------|---------|
 | 1978/03 | 出生 | — | — | — |
@@ -664,7 +670,7 @@ ALT/AST 持續正常（9–13/7–9），Cretrol 肝毒性 clear。Albumin 4.1�
 
 ##### 肝功能 + 營養 — 穩定
 
-ALT/AST 11/12（正常）、Albumin 4.1（略降但正常）、ALP 54（持續穩定下降趨勢 57→60→56→54）、Cholesterol 112、TG 182。Cretrol 肝毒性持續 clear。
+ALT/AST 11/12（正常）、Albumin 4.1（略降但正常）、ALP 54（持續穩定下降趨勢 57→60→56→54）、Cholesterol 112、TG 182（飯後值，空腹估 ~120）。Cretrol 肝毒性持續 clear。
 
 ##### 🎯 結論 — 三層評估
 
