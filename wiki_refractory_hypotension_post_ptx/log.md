@@ -1580,3 +1580,14 @@ User query：「那我的意思是如果考慮足部血管狀態，移植要放�
 1. `analysis_master_timeline` Master Timeline 表：新增 12/10 lab 列 + 6/09 brain MRI 列
 2. `analysis_master_timeline`：新增「2026/12/10 松禾月度 lab」段——含完整數據對照表、iron studies 解讀（Ferritin↑ 但 TSAT 卡住）、iPTH 解讀（停 vit D 半年效果微弱、可能永久性 relative hypoparathyroidism）
 3. `analysis_master_timeline`：新增「2026/06/09 腦部 MRI/MRA」段——含完整報告、與 2023/12 比較表
+
+## [2026-12-13] analysis | 四個月趨勢綜合分析（9/10 → 10/08 → 11/05 → 12/10）
+
+新增「四個月趨勢綜合分析」段至 `analysis_master_timeline`，含：
+- 11 月預測回顧驗證表（MCV↑ ✅、Ferritin ❌ 僅 1/3 target、TSAT ❌、iPTH ❌、Glucose ✅）
+- URR plateau 分析（連續 3 月 73-74%）
+- Iron studies 瓶頸分析（Ferritin ~5x↑ 但 TSAT 僅 +1.3pp → oral iron 效率可能不足）
+- iPTH 停滯分析（停 vit D 7 月僅升 3.2 → 可能 autoimplant 天花板）
+- 血液學首見改善信號（RDW 首降 22.6→21.8、MCV/MCH 微升）
+- 電解質全面穩定（K 4.1 四個月最佳、Glucose/Uric acid 回正常）
+- 三層結論：已到位 / 正在改善 / 仍卡住（IV iron 討論 + iPTH new normal 討論）
