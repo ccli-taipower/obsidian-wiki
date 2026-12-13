@@ -1590,4 +1590,10 @@ User query：「那我的意思是如果考慮足部血管狀態，移植要放�
 - iPTH 停滯分析（停 vit D 7 月僅升 3.2 → 可能 autoimplant 天花板）
 - 血液學首見改善信號（RDW 首降 22.6→21.8、MCV/MCH 微升）
 - 電解質全面穩定（K 4.1 四個月最佳、Glucose/Uric acid 回正常）
-- 三層結論：已到位 / 正在改善 / 仍卡住（IV iron 討論 + iPTH new normal 討論）
+- 三層結論：已到位 / 正在改善 / 仍卡住（IV iron 加量討論 + iPTH new normal 討論）
+
+## [2026-12-13] update | iPTH ~30 確認為永久狀態 + 鐵補充方式修正
+
+**關鍵更新**：
+- `analysis_refractory_idh_treatment_plan`：結論全面修訂——iPTH 回升策略從「最關鍵」降級為「已完成但達天花板」，治療目標從「根治」轉為「在 iPTH ~30 前提下最大化代償」；新增策略進度總表；adynamic bone disease 長期監控
+- `analysis_master_timeline`：修正鐵補充來源——病人目前無口服鐵，Ferritin 回升來自透析中 IV iron（非 ferric citrate 的鐵成分）；TSAT 在 IV iron 下仍 6.6% 的解讀改為評估加大劑量/頻率

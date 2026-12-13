@@ -388,9 +388,9 @@ tags: [master_timeline, medical_history, surgical_history, imaging_history, lab_
 | Iron | 18 | **21** | 60-170 | ❌ |
 | TIBC | 339 | **316** | 240-450 | ✅ 範圍內 |
 
-→ **Ferritin 6.9→33.4 ~5 倍回升**確認補鐵有效（ferric citrate 推斷正確），但 **TSAT 只從 5.3→6.6%**（+1.3pp），鐵仍主要進入儲備（Ferritin↑），無法有效載入 transferrin 進入造血。MCV/MCH 微升 + RDW 首降是積極信號，但完全回正需更多時間。
+→ **Ferritin 6.9→33.4 ~5 倍回升**確認補鐵有效。病人目前**無口服鐵**，鐵補充來源為**透析中 IV iron**（ferric citrate 的角色為 phosphate binder，非主要補鐵來源）。但 **TSAT 只從 5.3→6.6%**（+1.3pp），鐵仍主要進入儲備（Ferritin↑），無法有效載入 transferrin 進入造血。MCV/MCH 微升 + RDW 首降是積極信號，但完全回正需更多時間。
 
-→ **臨床意義**：oral ferric citrate 的鐵吸收效率有限，以目前 TSAT 6.6% 的嚴重程度，可能需要**評估 IV iron 補充**以加速回正。
+→ **臨床意義**：即使在 IV iron 補充下 TSAT 仍極低（6.6%），可能原因：(1) IV iron 劑量/頻率不足以追上消耗速率、(2) functional iron deficiency（ADPKD 保留 EPO 分泌 → 造血需求高 → 鐵消耗快）。建議與醫師討論**是否需要加大 IV iron 劑量或頻率**。
 
 #### 🦴 iPTH 解讀 — 停 vit D 半年效果微弱
 
@@ -608,7 +608,7 @@ ALT/AST 持續正常（9–13/7–9），Cretrol 肝毒性 clear。Albumin 4.1�
 
 #### 📈 四個月趨勢綜合分析（9/10 → 10/08 → 11/05 → 12/10）
 
-> **一句話總結**：透析充分性穩定達標（URR 73-74% plateau）、P 連續 2 月達標、K/Glucose/Uric acid 全面回正常，iron-restricted erythropoiesis 出現首個改善信號（RDW↓ + MCV/MCH↑），但 TSAT 6.6% 幾乎未動提示 oral iron 效率可能不足；iPTH 31.8 停 vit D 7 個月僅升 3.2，可能是 PTX 後 autoimplant 分泌天花板。
+> **一句話總結**：透析充分性穩定達標（URR 73-74% plateau）、P 連續 2 月達標、K/Glucose/Uric acid 全面回正常，iron-restricted erythropoiesis 出現首個改善信號（RDW↓ + MCV/MCH↑），但 **TSAT 6.6% 在 IV iron 補充下仍幾乎未動**——鐵進入儲備但無法有效載入造血，需評估劑量或頻率；iPTH 31.8 確認為 PTX 後 autoimplant 分泌天花板。
 
 ##### URR — 穩定進入平台期
 
@@ -630,7 +630,7 @@ ALT/AST 持續正常（9–13/7–9），Cretrol 肝毒性 clear。Albumin 4.1�
 | Iron | 18 | **21** | 60-170 | ❌ |
 | TIBC | 339 | **316** | 240-450 | ✅ |
 
-→ **Ferritin ~5 倍回升確認 ferric citrate 補鐵有效**，但 **TSAT 只從 5.3→6.6%**——鐵進入儲備（Ferritin↑）但無法有效載入 transferrin 進入造血。以此嚴重程度（TSAT 僅 target 的 1/3），**oral iron 可能效率不足，建議評估 IV iron 加速回正**。
+→ **Ferritin ~5 倍回升確認 IV iron 補鐵有效**（病人目前無口服鐵，鐵補充來源為透析中 IV iron），但 **TSAT 只從 5.3→6.6%**——鐵進入儲備（Ferritin↑）但無法有效載入 transferrin 進入造血。**即使在 IV iron 補充下 TSAT 仍極低**，可能需評估 IV iron 劑量/頻率是否足夠，或是否有 functional iron deficiency（EPO 需求超過鐵釋放速率）。
 
 ##### iPTH — 停 vit D 策略進入瓶頸
 
@@ -685,9 +685,9 @@ ALT/AST 11/12（正常）、Albumin 4.1（略降但正常）、ALP 54（持續�
 2. RDW 首降 + MCV/MCH 微升（造血端開始反應）
 
 **🚨 仍卡住（下次門診 must-do）：**
-1. **TSAT 6.6%**（target >20%）——oral iron 可能不夠，討論 **IV iron**
+1. **TSAT 6.6%**（target >20%）——已在 IV iron 補充下仍極低，討論**加大 IV iron 劑量/頻率**
 2. **iPTH 31.8**（target 150-300）——可能是 autoimplant 天花板，討論是否為 **new normal** + adynamic bone 風險管理
-3. 持續追蹤 MCV/MCH 回升速度——若 1-2 月內仍無明顯回升，更支持 IV iron 介入
+3. 持續追蹤 MCV/MCH 回升速度——若 1-2 月內仍無明顯回升，更支持加大 IV iron 劑量
 
 ---
 
