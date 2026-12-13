@@ -85,7 +85,7 @@ tags: [master_timeline, medical_history, surgical_history, imaging_history, lab_
 | 🔥 **2026/10/08** | 🩸 抽血 | **松禾月度完整 panel**（健康存摺 115/10/08）| **P 6.2 H**（9/10 5.9→6.2 持續惡化）、Plt **650 H**（reactive thrombocytosis peak）、Hb 11.5 穩定、**URR 69.2%**（回升 +6.5pp、重新達標）、Cr 12.52、K 5.0、Ca 9.1、Na 134、Glucose 105、Uric acid 8.0、ALT 13/AST 9、Alb 4.3、ALP 60。**❌ 仍缺**：iron studies / iPTH / LDL / CK | 本頁 §10/08+11/05 lab 表 |
 | 🔥 **2026/11/05** | 🩸 抽血 | **松禾月度完整 panel**（健康存摺 115/11/05）| 🎉 **P 4.2 首次達標**（6.2→4.2 斷崖式 −32%、推斷 ferric citrate 介入）、Plt **480**（650→480 驟降、citrate 抗血小板效應）、Hb 11.3 穩定、🎉 **URR 74.0%**（三月 trajectory 62.7→69.2→74.0、HD 效率持續改善）、Ca 8.6（略降、ferric citrate 取代部分 CaCO3）、Ca×P 36.1（−35% vs 10/08）、K 5.0、Na 135、Glucose 111、Uric acid 7.2、ALT 9/AST 8、Alb 4.3、ALP 56。**❌ 仍缺**：iron studies / iPTH / LDL / CK——**連續 5 個月未追蹤** | 本頁 §10/08+11/05 lab 表 |
 | 🔥 **2026/12/10** | 🩸 抽血 | **松禾月度完整 panel + 終於含 iron studies + iPTH**（健康存摺 115/12/10）| 🎉 **Ferritin 33.4**（6.9→33.4 ~5 倍回升、補鐵有效但仍 < HD target 100）、**TSAT 6.6%**（5.3→6.6%、仍極低 < 20% target）、Iron 21、TIBC 316、🎉 **iPTH 31.8**（28.6→31.8、停 vit D 半年僅升 3.2、仍遠低於 150-300 target）、P 4.5 ✅ 持續達標、URR **73.7%** ✅ 維持、K **4.1**（5.0→4.1 大幅改善）、Glucose **98** 回正常、**RDW 21.8↓ 首次下降**、MCV 71.0/MCH 19.3/MCHC 27.2 微升、Hb 11.3 穩定、Ca 8.6、Na 138、Cr 11.26、Plt 501、Alb 4.1、ALP 54、ALT 11/AST 12、Cholesterol 112、TG 182、Uric acid 5.9↓ | 本頁 §12/10 lab 表 |
-| **2026/06/09** | 影像 | **腦部 MRI/MRA 無造影劑（NTUH）**（報告 115/12/13 上傳）| FLAIR 雙側大腦白質幾個模糊高訊號結節、腦溝腦室正常、DWI 無限制擴散、顱骨完整、MRA Willis 環無明確血管異常。**Minimal non-specific white matter change**（與 2023/12 一致、無進展）| 本頁 §Brain MRI |
+| **2026/12/01** | 影像 | **腦部 MRI/MRA 無造影劑（NTUH）**（開單 115/06/09、檢查 115/12/01、報告 115/12/13 上傳）| FLAIR 雙側大腦白質幾個模糊高訊號結節、腦溝腦室正常、DWI 無限制擴散、顱骨完整、MRA Willis 環無明確血管異常。**Minimal non-specific white matter change**（與 2023/12 一致、無進展）| 本頁 §Brain MRI |
 | **2026/10/13**（預定）| 評估 | **AVG PTA #2 follow-up**（葉聰賜）| 主動討論：vein mapping / surveillance US 縮短間隔 / DCB / 備用通路啟動 timing | [CAD §C](analysis_cad_contribution_to_refractory_idh.md) |
 
 ---
@@ -401,12 +401,13 @@ tags: [master_timeline, medical_history, surgical_history, imaging_history, lab_
 
 → **臨床 implication**：iPTH 31.8 長期停滯 = **adynamic bone disease 風險持續**。需與醫師討論是否接受此 iPTH 水平為 PTX 後 new normal，或考慮其他促進 PTH 分泌的策略。
 
-### 2026/06/09 腦部 MRI/MRA（NTUH，報告 2026/12/13 上傳）
+### 2026/12/01 腦部 MRI/MRA（NTUH，報告 2026/12/13 上傳）
 
 **檢查**：磁振造影 — 無造影劑（醫囑代碼 33084B）
-**就醫日期**：115/06/09（2026/06/09）
+**開單日期**：115/06/09（2026/06/09）
+**實際檢查日期**：115/12/01（2026/12/01）
 **醫事機構**：台大醫院
-**報告上傳**：115/12/13 12:43（延遲 6 個月上傳）
+**報告上傳**：115/12/13 12:43
 
 **報告內容**：
 > MRI of the brain without i.v. contrast enhancement shows:
@@ -419,14 +420,14 @@ tags: [master_timeline, medical_history, surgical_history, imaging_history, lab_
 
 **與 2023/12 腦部 MRI 比較**：
 
-| 項目 | 2023/12 | 2026/06/09 | 評估 |
+| 項目 | 2023/12 | 2026/12/01 | 評估 |
 |------|---------|------------|------|
 | 顱內動脈瘤 | 陰性 | MRA Willis 環無異常 | ✅ **ADPKD 相關動脈瘤 screening 仍陰性** |
-| 白質變化 | 輕微 WMH | Minimal non-specific WM change | ✅ **無明顯進展**（2.5 年間穩定）|
+| 白質變化 | 輕微 WMH | Minimal non-specific WM change | ✅ **無明顯進展**（3 年間穩定）|
 | 微出血 | 無 | DWI 無限制擴散 | ✅ |
 | 腦溝腦室 | — | 正常 | ✅ 無腦萎縮 |
 
-→ **ADPKD 病人需要定期腦部 MRA screening**（顱內動脈瘤發生率 ~12% vs 一般人 2-3%）。2023/12 和 2026/06 兩次都是陰性，間隔 2.5 年，是好消息。白質變化穩定，與 HD + CAD 背景相符，無需特別處理。
+→ **ADPKD 病人需要定期腦部 MRA screening**（顱內動脈瘤發生率 ~12% vs 一般人 2-3%）。2023/12 和 2026/12/01 兩次都是陰性，間隔 3 年，是好消息。白質變化穩定，與 HD + CAD 背景相符，無需特別處理。
 
 ---
 
@@ -671,7 +672,7 @@ ALT/AST 11/12（正常）、Albumin 4.1（略降但正常）、ALP 54（持續�
 1. URR 73-74%（連續 3 月 > 65%）
 2. P 4.2-4.5（連續 2 月 KDIGO 達標）
 3. K / Glucose / Uric acid / Na 全面正常
-4. 腦部 MRI 2.5 年穩定、ADPKD 動脈瘤 screening 陰性
+4. 腦部 MRI 3 年穩定（2023/12 → 2026/12/01）、ADPKD 動脈瘤 screening 陰性
 
 **🟡 正在改善中：**
 1. Ferritin 6.9→33.4（補鐵有效、方向正確）
